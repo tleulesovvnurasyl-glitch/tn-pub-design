@@ -1,6 +1,6 @@
 # tn pub tokens
 
-Source: screenshots of the Figma file "tn pub - Java Learning". Values with `~` are estimated by eye and must be confirmed in Figma (Design panel / Variables). Update this file when confirmed.
+Source: Figma file "tn pub - Java Learning" (values confirmed by the author) plus screenshots. Values marked `~` are scaled estimates, not read from Figma.
 
 ## Colors
 
@@ -8,7 +8,7 @@ Source: screenshots of the Figma file "tn pub - Java Learning". Values with `~` 
 |---|---|---|
 | bg | `#FFFFFF` | screen background |
 | surface | `~#EFEAFD` | hero block, input fields |
-| accent | `~#7752E5` | logo, primary button fill, links, hero text |
+| accent | `#7654E8` | logo, primary button fill, links, hero text (confirmed) |
 | text-primary | `~#111111` | titles |
 | text-secondary | `~#6B6B80` | body text, labels |
 | on-accent | `#FFFFFF` | label on primary button |
@@ -19,27 +19,28 @@ Source: screenshots of the Figma file "tn pub - Java Learning". Values with `~` 
 
 | Style | Weight | Size | Use |
 |---|---|---|---|
-| logo | Regular | ~16 | `tn pub` |
-| hero | Regular | ~20 | text inside hero block (accent) |
-| title | Bold | ~16-18 | screen title, 2 lines max |
-| body | Regular | ~10-12 | descriptions, list rows, form text |
-| label | Regular | ~10 | field labels |
-| button | Regular | ~12 | primary button label |
-| nav / link | Regular | ~9-10 | bottom nav, text links |
-| code | Monospace | ~10 | code block and console |
+| title | Bold | 28 (confirmed) | screen title, 2 lines max |
+| logo | Regular | ~28 | `tn pub` |
+| hero | Regular | ~36 | text inside hero block (accent) |
+| body | Regular | ~18 | descriptions, list rows, form text |
+| label | Regular | ~16 | field labels |
+| button | Regular | ~20 | primary button label |
+| nav / link | Regular | ~16 | bottom nav, text links |
+| code | Monospace | ~16 | code block and console |
 
-Line height: Auto. Letter spacing: 0%. Confirmed in Figma: font Inter, Regular 16 on the selected text, line height Auto, spacing 0%.
+Line height: Auto. Letter spacing: 0%.
+The `~` sizes are the title size (28) scaled by the ratios seen on the screens. Check them in Figma and replace.
 
 ## Spacing and layout
 
-- Horizontal screen padding: ~28 (code block selected at X = 28).
-- Vertical rhythm: logo -> hero ~ 24 -> title ~ 24 -> content ~ 16 -> button pinned near the bottom -> link/nav.
-- Primary button height: ~28-32 at 26% zoom, i.e. standard 48-ish touch height. Confirm.
-- Corner radius: 0 everywhere (confirmed: frames show radius 0).
-- Fill of frames: `#FFFFFF`, opacity 100%, Clip content on.
-- Prefer a 4-based scale for any new spacing: 4, 8, 12, 16, 24, 32.
+- Frame: mobile 390 x 844 (confirmed), desktop 1440 x 1024 (confirmed).
+- Horizontal screen padding: 28.
+- Corner radius: 0 everywhere. Frame fill `#FFFFFF`, clip content on.
+- Primary button: full width (390 - 2 x 28 = 334), ~56 high, pinned near the bottom.
+- Spacing scale (multiples of 4): 4, 8, 12, 16, 24, 32, 48.
+- Vertical rhythm: logo -> hero 32, hero -> title 32, title -> content 24, content -> button flexible, button -> nav 24.
 
-## Frame sizes
+## Component names (for Figma and code)
 
-- Desktop: 1440 x 1024 (confirmed, frame "25 - Desktop - Dashboard").
-- Mobile: ~360 wide, tall phone aspect (~0.46). Confirm exact width/height in Figma.
+`Primary button`, `Text link`, `Hero block`, `Input field`, `Radio option`, `List row`, `Code block`, `Feedback block`, `Bottom nav`, `Logo`.
+Use these exact names when describing or building screens.
