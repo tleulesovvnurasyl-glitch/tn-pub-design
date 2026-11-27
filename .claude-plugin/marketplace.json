@@ -1,1 +1,13 @@
-
+{
+  "name": "tn-pub-design",
+  "owner": {
+    "name": "tn pub"
+  },
+  "plugins": [
+    {
+      "name": "tn-pub-design",
+      "source": "./plugins/tn-pub-design",
+      "description": "Design system skill for the tn pub Java learning app: colors, type, components and screen patterns."
+    }
+  ]
+}
