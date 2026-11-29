@@ -40,6 +40,14 @@ The `~` sizes are the title size (28) scaled by the ratios seen on the screens. 
 - Spacing scale (multiples of 4): 4, 8, 12, 16, 24, 32, 48.
 - Vertical rhythm: logo -> hero 32, hero -> title 32, title -> content 24, content -> button flexible, button -> nav 24.
 
+## Figma UI kit
+
+File "tn pub - UI Kit": https://www.figma.com/design/4enjfxOCWWu06hVvFLdBGt
+- Variables: `Primitives` (hidden raw palette), `Color` (semantic, aliases: bg, surface, accent, on-accent, text/primary, text/secondary, error, success), `Spacing` (space/4..48, size/button 56, radius/none 0).
+- Text styles: Title, Logo, Hero, Body, Label, Button, Nav, Code (sizes as in the table above).
+- Components page: Logo, Primary button, Text link, Hero block, Input field (State=Default/Error), Radio option (Selected), List row (State=Todo/Current/Done), Code block, Feedback block (Type=Wrong/Correct), Bottom nav.
+- Always bind fills to `Color` variables and text to the styles; never hardcode hex.
+
 ## Component names (for Figma and code)
 
 `Primary button`, `Text link`, `Hero block`, `Input field`, `Radio option`, `List row`, `Code block`, `Feedback block`, `Bottom nav`, `Logo`.

@@ -1,1 +1,8 @@
-{"name": "tn-pub-design", "version": "1.0.1", "description": "Design system skill for the tn pub Java learning app: colors, type, components and screen patterns.", "author": {"name": "tn pub"}}
+{
+  "name": "tn-pub-design",
+  "version": "1.1.0",
+  "description": "Design system skill for the tn pub Java learning app: colors, type, components and screen patterns.",
+  "author": {
+    "name": "tn pub"
+  }
+}
