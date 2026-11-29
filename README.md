@@ -1,6 +1,6 @@
 # tn-pub-design
 
-Claude skill with the design system of **tn pub** (Java learning app): tokens, components, 27-screen catalog.
+Claude skill with the design system of **tn pub** (Java learning app): tokens, components, 27-screen catalog, linked Figma UI kit v2.
 
 ## Install
 

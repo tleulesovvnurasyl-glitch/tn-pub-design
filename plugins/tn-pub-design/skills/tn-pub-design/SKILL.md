@@ -45,7 +45,15 @@ Top to bottom, all inside the same horizontal padding:
 - **List row**: small text row, numbered ("01 Java негіздері", "1. Java деген не?"). Current item is marked with a filled bullet, done items with a check.
 - **Code block**: monospace, small, left-aligned, file name `Main.java` above in accent. Result lines below: `Console` label, output in dark; compile error text in red; success line in green with a check.
 - **Feedback block** (quiz/practice result): `Таңдалған жауап: ...` plus a one-line explanation. Wrong = red, correct = green, then a primary button ("Қайта ойлан" / "Келесі сұрақ").
-- **Bottom nav**: four text items, small, accent, spaced evenly. No icons.
+- **Bottom nav**: four text items, small, spaced evenly. No icons. The current item is accent, the others gray.
+
+### States (from the Figma UI kit v2)
+
+- Primary button: `Disabled` = accent at 40% opacity while required input is missing (e.g. quiz with no answer selected). Never a gray or second color.
+- Input field: `Focus` = 1.5 px accent outline; `Error` = red label, red outline and a red helper line; `Filled` = value in dark text, `Default` = placeholder in gray.
+- Code block: console result `Success` = green line with a check, `Error` = red compiler message.
+- List row: `Todo` ○ gray, `Current` ● accent, `Done` ✓ green.
+- Figma file and component/variant names: `references/tokens.md` section "Figma UI kit".
 
 ## Which pattern for which screen
 

@@ -1,5 +1,10 @@
 # Changelog
 
+## 2.0.0 - 2026-11-29
+- New Figma UI kit v2 on the author account: 3 pages (Foundations, Components, Screens), documented cover, read me, colors, typography, spacing and a changelog page inside the file.
+- Components now have states: button Disabled, input Focus / Filled / Error, code block Success / Error, nav Active item. 6 key screens built from instances.
+- Skill: added a States section and the new Figma link; old kit marked superseded.
+
 ## 1.1.0 - 2026-11-29
 - Added the Figma UI kit (variables, text styles, 10 components) and linked it in tokens.md.
 
